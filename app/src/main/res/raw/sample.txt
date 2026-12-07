@@ -1,0 +1,3 @@
+hello android
+learning internal storage
+welcome to storagelab
